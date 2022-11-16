@@ -1,6 +1,6 @@
 **URL**: chat/api/\<VERSION\>
 
-## Schema
+## Schemas
 
 ### Room
 
