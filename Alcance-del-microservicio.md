@@ -4,28 +4,47 @@
 
 ### Room
 
-![image](https://user-images.githubusercontent.com/56023983/201470559-8864be20-5cd3-49e9-bc36-9cc38e744ebe.png)
+```
+id: { type: String },
+name: { type: String, default: 'New group' },
+description: { type: String },
+participants: [
+  id: { type: String }
+],
+createdAt: { type: Date },
+updatedAt: { type: Date } 
+```
 
-#### Features
-
-##### CRUD
-- (CREATE) Create room
-- (READ) Get room
-- (UPDATE) Add/remove participants
-- (DELETE) Delete room
-
-##### Endpoints
+#### Endpoints
 - GET /rooms
 - GET /rooms/:id
+- GET /rooms/:id/messages
 - POST /rooms
+- PATCH /rooms/:id/info
 - PATCH /rooms/:id/participants
 - DELETE /rooms/:id
 
 ### Message
 
-![image](https://user-images.githubusercontent.com/56023983/201470722-15e999d8-0baf-4900-9e51-8f7164391299.png)
+```
+id: { type: String },
+userId: { type: String },
+roomId: { type: String },
+text: { type: String },
+replyTo: { type: String }, 
+reports: [
+  {
+    id: { type: String },
+    userId: { type: String },
+    madeAt: { type: Date }
+  }
+],
+createdAt: { type: Date },
+updatedAt: { type: Date } 
+```
 
-##### Endpoints
+#### Endpoints
 - GET /messages
 - POST /messages
 - PATCH /messages/:id
+- PATCH /messages/:id/report
