@@ -9,7 +9,8 @@ id: { type: String },
 name: { type: String, default: 'New group' },
 description: { type: String },
 participants: [
-  id: { type: String }
+  id: { type: String },
+  role: { type: Number }
 ],
 createdAt: { type: Date },
 updatedAt: { type: Date } 
