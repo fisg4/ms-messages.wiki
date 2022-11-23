@@ -5,12 +5,14 @@
 ### Room
 
 ```
-id: { type: String },
+_id: { type: ObjectId },
 name: { type: String, default: 'New group' },
 description: { type: String },
 participants: [
-  id: { type: String },
-  role: { type: Number }
+  id: { type: ObjectId },
+  role: { type: Number },
+  joinedAt: { type: Date },
+  leftAt: { type: Date }
 ],
 createdAt: { type: Date },
 updatedAt: { type: Date } 
@@ -28,18 +30,16 @@ updatedAt: { type: Date }
 ### Message
 
 ```
-id: { type: String },
-userId: { type: String },
-roomId: { type: String },
+_id: { type: ObjectId },
+userId: { type: ObjectId },
+roomId: { type: ObjectId },
 text: { type: String },
-replyTo: { type: String }, 
-reports: [
-  {
-    id: { type: String },
-    userId: { type: String },
-    madeAt: { type: Date }
-  }
-],
+replyTo: { type: ObjectId }, 
+reportedBy: {
+  id: { type: String },
+  userId: { type: String },
+  madeAt: { type: Date }
+},
 createdAt: { type: Date },
 updatedAt: { type: Date } 
 ```
