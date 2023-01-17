@@ -109,9 +109,7 @@ Para más información sobre las rutas existentes, se proporciona la documentaci
 
   - Debe haber definida una imagen Docker del proyecto
 
-  - Debe haber pruebas de componente implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o similar. Como norma general debe haber tests para todas las funciones del API no triviales de la aplicación. Probando tanto escenarios positivos como negativos.
-
-  - Debe haber pruebas de integración con la base de datos.
+  - Debe haber pruebas de componente implementadas en Javascript para el código del backend utilizando Jest y pruebas de integración con la base de datos. → Dichas pruebas se encuentran <a href="https://github.com/fisg4/ms-messages/tree/main/tests">aquí</a>.
 
 ✔️ - Diseño de un customer agreement para la aplicación en su conjunto con dos planes de precios que considere características funcionales y extrafuncionales. Este diseño debe contemplar el uso de SendGrid o algún otro servicio externo con un plan de precios múltiple.
 
@@ -144,15 +142,14 @@ frontend.
 
 ✔️ - Todos los requisitos del nivel hasta 7 puntos
 
-✔️ - Un mínimo de 20 pruebas incluyendo casos positivos y negativos.
+✔️ - Un mínimo de 20 pruebas incluyendo casos positivos y negativos. → El con junto de pruebas se puede encontrar <a href="https://github.com/fisg4/ms-messages/tree/main/tests">aquí</a>.
 
 ✔️ - Justificación del coste de cada plan del customer agreement.
 
 ✔️ - Tener el API REST documentado con <a href="https://messages-fastmusik-marmolpen3.cloud.okteto.net/docs/#/">Swagger</a>.
 
- - Al menos 5 de las características del microservicio avanzado implementados.
+✔️ - Al menos 5 de las características del microservicio avanzado implementados.
 
-✔️ - Al menos 3 de las características de la aplicación basada en microservicios 
-avanzada implementados, que son:
+✔️ - Al menos 3 de las características de la aplicación basada en microservicios avanzada implementados, que son:
 
 ## Análisis de esfuerzo.
