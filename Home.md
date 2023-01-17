@@ -83,4 +83,72 @@ Cada entidad tiene sus rutas asociadas y por consiguiente sus controladores asoc
 Para más información sobre las rutas existentes, se proporciona la documentación en <a href="https://messages-fastmusik-marmolpen3.cloud.okteto.net/docs/#/">Swagger</a>.
 
 ## Justificación de requisitos.
+
+### Nivel hasta 5 puntos
+
+
+✔️ - Microservicio básico completamente implementado.
+
+  - El backend debe ser un API REST tal como se ha visto en clase implementando al menos los métodos GET, POST, PUT y DELETE y devolviendo un conjunto de códigos de estado adecuado.
+  - La API debe tener un mecanismo de autenticación.
+  - Debe tener un frontend que permita hacer todas las operaciones de la API (este frontend puede ser individual o estar integrado con el resto de frontends).
+  - Debe estar desplegado y accesible en la nube.
+  - La API que gestione el recurso también debe ser accesible en una dirección bien versionada.
+  - Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas.
+  - Debe tener persistencia utilizando MongoDB u otra base de datos no SQL.
+  - Deben validarse los datos antes de almacenarlos en la base de datos (por ejemplo, haciendo uso de mongoose).
+  - Se debe utilizar gestión del código fuente y mecanismos de integración continua: o El código debe estar subido a un repositorio de Github siguiendo Github flow o El código debe compilarse y probarse automáticamente usando GitHub Actions u otro sistema de integración continua en cada commit
+  - Debe haber definida una imagen Docker del proyecto
+  - Debe haber pruebas de componente implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o similar. Como norma general debe haber tests para todas las funciones del API no triviales de la aplicación. Probando tanto escenarios positivos como negativos.
+  - Debe haber pruebas de integración con la base de datos.
+
+✔️ - Diseño de un customer agreement para la aplicación en su conjunto con dos planes de precios que considere características funcionales y extrafuncionales. Este diseño debe contemplar el uso de SendGrid o algún otro servicio externo con un plan de precios múltiple.
+
+✔️ - Este documento que se está leyendo actualmente.
+
+✔️ - Vídeo demonstración de la aplicación en funcionamiento.
+
+✔️ - Presentación de la aplicación.
+
+### Nivel hasta 7 puntos
+
+✔️  - Todos los requisitos del nivel hasta 5 puntos
+
+✔️  - Aplicación basada en microservicios básica implementada
+
+✔️  - Análisis de límites de capacidad del customer agreement asumiendo que esto no 
+tiene implicaciones en el precio.
+
+✔️ - Al menos 3 de las características del microservicio avanzado implementados.
+
+Se han implementado las siguientes características:
+
+  - Implementar un frontend con rutas y navegación, utilizando _react-router-dom_
+
+  -  Usar redux como forma de gestionar el estado de los componentes de React en el 
+frontend.
+
+  -  Consumir alguna API externa. Se utilizó DeepL API para la traducción de mensajes.
+
+### Nivel hasta 9 puntos
+
+✔️ - Todos los requisitos del nivel hasta 7 puntos
+
+✔️ - Un mínimo de 20 pruebas incluyendo casos positivos y negativos.
+
+✔️ - Justificación del coste de cada plan del customer agreement.
+
+✔️ - Tener el API REST documentado con <a href="https://messages-fastmusik-marmolpen3.cloud.okteto.net/docs/#/">Swagger</a>.
+
+ - Al menos 5 de las características del microservicio avanzado implementados.
+
+✔️ - Al menos 3 de las características de la aplicación basada en microservicios 
+avanzada implementados, que son:
+
+  -  Tener un frontend común que integre los frontends de cada uno de los microservicios. Cada pareja debe ocuparse, al menos, de la parte específica de su microservicio en el frontend común.
+
+  -  Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.
+
+  - Hacer uso de un API Gateway con funcionalidad avanzada como un mecanismo de throttling o de autenticación.
+
 ## Análisis de esfuerzo.
