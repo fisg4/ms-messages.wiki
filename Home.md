@@ -89,17 +89,28 @@ Para más información sobre las rutas existentes, se proporciona la documentaci
 
 ✔️ - Microservicio básico completamente implementado.
 
-  - El backend debe ser un API REST tal como se ha visto en clase implementando al menos los métodos GET, POST, PUT y DELETE y devolviendo un conjunto de códigos de estado adecuado.
-  - La API debe tener un mecanismo de autenticación.
-  - Debe tener un frontend que permita hacer todas las operaciones de la API (este frontend puede ser individual o estar integrado con el resto de frontends).
-  - Debe estar desplegado y accesible en la nube.
-  - La API que gestione el recurso también debe ser accesible en una dirección bien versionada.
-  - Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas.
-  - Debe tener persistencia utilizando MongoDB u otra base de datos no SQL.
-  - Deben validarse los datos antes de almacenarlos en la base de datos (por ejemplo, haciendo uso de mongoose).
-  - Se debe utilizar gestión del código fuente y mecanismos de integración continua: o El código debe estar subido a un repositorio de Github siguiendo Github flow o El código debe compilarse y probarse automáticamente usando GitHub Actions u otro sistema de integración continua en cada commit
+  - El backend debe ser un API REST tal como se ha visto en clase implementando al menos los métodos GET, POST, PUT y DELETE y devolviendo un conjunto de códigos de estado adecuado. → Dicho backend se puede encontrar en el código fuente de este repositorio.
+
+  - La API debe tener un mecanismo de autenticación. → Se utilizó JWT para realizar la autenticación.
+
+  - Debe tener un frontend que permita hacer todas las operaciones de la API (este frontend puede ser individual o estar integrado con el resto de frontends). → Se utilizó un <a href="https://github.com/fisg4/client">Frontend común</a>.
+
+  - Debe estar desplegado y accesible en la nube. → Accesible desde 
+
+  - La API que gestione el recurso también debe ser accesible en una dirección bien versionada. → La ruta de la API está bien versionada: se especifica tras el hostname (y puerto en caso de ser en local), el texto _api/v1_, indicando que es la primera versión de la API. <br> Esta versión es seguida del resto del endpoint que dependerá de la operación que queramos hacer sobre un recurso concreto; i.e. si queremos hacer una llamada que realice una operación sobre room, llamaremos a _api/v1/room_ seguido del endpoint necesario para realizar la acción.
+
+  - Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. → Nuevamente, referencia a <a href="https://messages-fastmusik-marmolpen3.cloud.okteto.net/docs/#/">Swagger</a>.
+
+  - Debe tener persistencia utilizando MongoDB u otra base de datos no SQL. → Se utilizó MongoDB para la persistencia de datos. La configuración de la base de datos se puede encontrar en el fichero <a href="https://github.com/fisg4/ms-messages/blob/main/src/db.js">db.js</a>.
+
+  - Deben validarse los datos antes de almacenarlos en la base de datos (por ejemplo, haciendo uso de mongoose). → Se ha utilizado _mongoose_ para la validación de los datos antes de almacenarlos. Esto, se puede ver en los modelos de las distintas entidades.
+
+  - Se debe utilizar gestión del código fuente y mecanismos de integración continua: o El código debe estar subido a un repositorio de Github siguiendo Github flow o El código debe compilarse y probarse automáticamente usando GitHub Actions u otro sistema de integración continua en cada commit.
+
   - Debe haber definida una imagen Docker del proyecto
+
   - Debe haber pruebas de componente implementadas en Javascript para el código del backend utilizando Jest (el usado en los ejercicios) o similar. Como norma general debe haber tests para todas las funciones del API no triviales de la aplicación. Probando tanto escenarios positivos como negativos.
+
   - Debe haber pruebas de integración con la base de datos.
 
 ✔️ - Diseño de un customer agreement para la aplicación en su conjunto con dos planes de precios que considere características funcionales y extrafuncionales. Este diseño debe contemplar el uso de SendGrid o algún otro servicio externo con un plan de precios múltiple.
@@ -114,10 +125,9 @@ Para más información sobre las rutas existentes, se proporciona la documentaci
 
 ✔️  - Todos los requisitos del nivel hasta 5 puntos
 
-✔️  - Aplicación basada en microservicios básica implementada
+✔️  - Aplicación basada en microservicios básica implementada, i.e. la interacción completa entre todos los microservicios → Esto se ha logrado con llamadas a los distintos endpoints, siguiendo el esquema de la aplicación. Asimismo, a través de la API Gtateway
 
-✔️  - Análisis de límites de capacidad del customer agreement asumiendo que esto no 
-tiene implicaciones en el precio.
+✔️  - Análisis de límites de capacidad del customer agreement asumiendo que esto no tiene implicaciones en el precio.
 
 ✔️ - Al menos 3 de las características del microservicio avanzado implementados.
 
@@ -144,11 +154,5 @@ frontend.
 
 ✔️ - Al menos 3 de las características de la aplicación basada en microservicios 
 avanzada implementados, que son:
-
-  -  Tener un frontend común que integre los frontends de cada uno de los microservicios. Cada pareja debe ocuparse, al menos, de la parte específica de su microservicio en el frontend común.
-
-  -  Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.
-
-  - Hacer uso de un API Gateway con funcionalidad avanzada como un mecanismo de throttling o de autenticación.
 
 ## Análisis de esfuerzo.
